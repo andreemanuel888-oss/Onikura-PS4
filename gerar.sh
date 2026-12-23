@@ -1,0 +1,1 @@
+qemu-x86_64 /root/oo-full/OpenOrbis/PS4Toolchain/bin/linux/create-gp4 -out=pkg.gp4 --content-id=IV0000-BREW00083_00-HELLOWORLD000000 --files "eboot.bin sce_sys/about/right.sprx sce_sys/param.sfo sce_sys/icon0.png"
