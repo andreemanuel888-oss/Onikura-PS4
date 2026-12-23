@@ -1,0 +1,23 @@
+name: Compilar OpenOrbis
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Preparar ambiente
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y wget unzip make clang lld
+
+      - name: Verificar arquivos
+        run: |
+          echo "Projeto baixado com sucesso"
+          ls -la
+          ls -la sce_sys
